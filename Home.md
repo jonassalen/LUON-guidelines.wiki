@@ -3,7 +3,7 @@
 ## contents
 
 1. [[HTML|HTML]]
-- Test
+  - Test
 2. [[CSS|CSS]]
 3. [[Javascript|Javascript]]
 4. [[Images|Images]]
