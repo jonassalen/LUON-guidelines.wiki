@@ -3,7 +3,7 @@
 ## contents
 
 1. [[HTML|HTML]]
-2. CSS
-3. Javascript
-4. Images
+2. [[CSS|CSS]]
+3. [[Javascript|Javascript]]
+4. [[Images|Images]]
 5. Tools
