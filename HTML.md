@@ -61,15 +61,18 @@ Indent nested elements, except for inline elements.
 
 ### Doctype
 
-The minimal structure of a HTML document is:
+Make sure you add the right doctype to make sure the browser uses standards mode.
 
 ```html
 <!DOCTYPE html>
-<html>
-  <head>
-    <title></title>
-  </head>
-  <body>
-  </body>
+```
+
+### Lang-attribute
+
+Use the lang-attribute to define the language the content is in. This can be overridden per element ```<p lang="fr">Acceuil</p>```. [W3 documentation](https://www.w3.org/International/questions/qa-choosing-language-tags)
+
+```html
+<html lang="nl>
+...
 </html>
 ```
