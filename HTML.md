@@ -1,3 +1,6 @@
+1. [Syntax](#syntax)
+2. [Doctype & head](#doctype--head)
+
 # Syntax
 
 ### indentation
@@ -53,3 +56,5 @@ Indent nested elements, except for inline elements.
   <li>Lorem <strong>ipsum</strong></li>
 </ul>
 ```
+
+# Doctype & head
