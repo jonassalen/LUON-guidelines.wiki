@@ -10,7 +10,8 @@ no trailing slash in **self-closing** elements
 ✅ <link rel="stylesheet" href="css/style.css">
 ```
 
-Use closing tags
+Use **closing tags**
+
 ⛔ DON'T
 ```html
 <ul>
