@@ -1,8 +1,12 @@
 # Syntax
 
-**indentation**: soft tabs with 2 spaces
+### indentation
+We use soft tabs with 2 spaces. See [[tools|Tools-&-settings]]
 
-no trailing slash in **self-closing** elements 
+### Trailing slash
+
+We don't write a trailing slash in self-closing elements
+ 
 ```html
 ⛔ <br />
 ⛔ <img src="logo.png" />
@@ -10,7 +14,9 @@ no trailing slash in **self-closing** elements
 ✅ <link rel="stylesheet" href="css/style.css">
 ```
 
-Use **closing tags**
+### Closing tags
+
+Closing tags are optional for some elements, but we use closing tags at all times for readability
 
 ⛔ DON'T
 ```html
@@ -25,4 +31,13 @@ Use **closing tags**
     <li>Lorem</li>
     <li>Ipsum</li>
 </ul>
+```
+
+### Double quotes
+Use double quotes around attributes at all times
+```html
+⛔ <a href=index.html class=btn
+⛔ <img src="logo.png" />
+✅ <br>
+✅ <link rel="stylesheet" href="css/style.css">
 ```
