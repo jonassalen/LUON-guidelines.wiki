@@ -61,7 +61,7 @@ Indent nested elements, except for inline elements.
 
 ### Doctype
 
-Make sure you add the right doctype to make sure the browser uses standards mode.
+Add the right doctype to make sure the browser uses standards mode.
 
 ```html
 <!DOCTYPE html>
@@ -76,3 +76,43 @@ Use the lang-attribute to define the language the content is in. This can be ove
 ...
 </html>
 ```
+
+### meta-tags
+
+**character encoding**: use utf-8 to avoid using character entities
+```html
+  <meta charset="UTF-8">
+```
+
+**title**: the title of the webpage. Mostly a combination of "title of the page - name of the website"
+
+```html
+  <title>pagetitle - sitename</title>
+```
+
+**description**: a brief description of the website. Will be shown in Google searchresults. The content should be represented on the website for SEO purposes.
+
+```html
+  <meta name="description" content="the website is about stuff.">
+```
+
+**social meta-tags**: you can help facebook, twitter and other social media sites by adding some extra meta-tags to your website
+- Facebook uses the opengraph protocol - [documentation](http://ogp.me/) - [debugger](https://developers.facebook.com/tools/debug/)
+
+  ```html
+  <meta property="og:url" content="" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="" />
+  <meta property="og:description" content="" />
+  <meta property="og:image" content="" />
+  ```
+
+- Twitter uses cards - [documentation](https://dev.twitter.com/cards/overview) - [card validator](https://cards-dev.twitter.com/validator)
+
+  ```html
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@twitter-handle" />
+  <meta name="twitter:title" content="" />
+  <meta name="twitter:description" content="" />
+  <meta name="twitter:image" content="" />
+  ```
