@@ -1,10 +1,10 @@
-# Tools
+## Tools
 - Preferred editor: [Atom by github](https://atom.io/)
 - Preferred browser: [Chrome by Google](https://www.google.com/chrome/)
 - Preferred FTP-client: [Filezilla](https://filezilla-project.org/)
 - Compiler: [Codekit](https://incident57.com/codekit/)
 
-##Editor settings
+## Editor settings
 
 > These settings are not optional. Conform indentation and linewrapping make it easy for the whole team to maintain the same code. Screenshots are from Atom.
 
