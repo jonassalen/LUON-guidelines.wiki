@@ -57,6 +57,10 @@ Indent nested elements, except for inline elements.
 </ul>
 ```
 
+### Capitalization
+
+Write HTML in lowercase. 
+
 # Doctype & head
 
 ### Doctype
@@ -77,42 +81,72 @@ Use the lang-attribute to define the language the content is in. This can be ove
 </html>
 ```
 
-### meta-tags
+### title & description
 
-**character encoding**: use utf-8 to avoid using character entities
-```html
-  <meta charset="UTF-8">
-```
 
 **title**: the title of the webpage. Mostly a combination of "title of the page - name of the website"
 
 ```html
-  <title>pagetitle - sitename</title>
+<title>pagetitle - sitename</title>
 ```
 
 **description**: a brief description of the website. Will be shown in Google searchresults. The content should be represented on the website for SEO purposes.
 
 ```html
-  <meta name="description" content="the website is about stuff.">
+<meta name="description" content="the website is about stuff.">
+```
+
+**favico**: generate with [faviconit](http://faviconit.com/) - just place it in the root-folder of your website.
+
+⛔ DON'T
+```html
+<link rel="shortcut icon" href="favicon.ico">
+```
+
+### meta-tags
+
+**character encoding**: use utf-8 to avoid using character entities
+```html
+<meta charset="UTF-8">
 ```
 
 **social meta-tags**: you can help facebook, twitter and other social media sites by adding some extra meta-tags to your website
 - Facebook uses the opengraph protocol - [documentation](http://ogp.me/) - [debugger](https://developers.facebook.com/tools/debug/)
 
   ```html
-  <meta property="og:url" content="" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="" />
-  <meta property="og:description" content="" />
-  <meta property="og:image" content="" />
+  <meta property="og:url" content="">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="">
+  <meta property="og:description" content="">
+  <meta property="og:image" content="">
   ```
 
 - Twitter uses cards - [documentation](https://dev.twitter.com/cards/overview) - [card validator](https://cards-dev.twitter.com/validator)
 
   ```html
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:site" content="@twitter-handle" />
-  <meta name="twitter:title" content="" />
-  <meta name="twitter:description" content="" />
-  <meta name="twitter:image" content="" />
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@twitter-handle">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
   ```
+
+**device meta-tags**: tags for device-specific attributes
+```html
+<meta name="meta-apple-mobile-web-app-status-bar-style" content="default | black | black-translucent"> <!-- iOS status bar -->
+<link rel="apple-touch-icon" href="apple-touch-icon.png"> <!-- 180x180 pixels -->
+<meta name="theme-color" content="#db5945"> <!-- ANDROID chrome color -->
+```
+
+### CSS en JS files
+
+Include CSS-files in the ```<head>``` and - if possible JS-files at the end of the ```<body>```. Don't use the type-attribute.
+```html
+<head>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  ...
+  <script src="javascript.js"></script>
+</body>
+```
