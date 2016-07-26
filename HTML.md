@@ -39,3 +39,17 @@ Use double quotes around attributes at all times
 ⛔ <div class=wrapper>
 ✅ <div class="wrapper">
 ```
+
+### Indentation
+Indent nested elements, except for inline elements.
+
+⛔ DON'T
+```html
+<ul><li>Lorem <strong>ipsum</strong></li></ul>
+```
+✅ DO
+```html
+<ul>
+  <li>Lorem <strong>ipsum</strong></li>
+</ul>
+```
