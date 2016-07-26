@@ -58,3 +58,18 @@ Indent nested elements, except for inline elements.
 ```
 
 # Doctype & head
+
+### Doctype
+
+The minimal structure of a HTML document is:
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title></title>
+  </head>
+  <body>
+  </body>
+</html>
+```
