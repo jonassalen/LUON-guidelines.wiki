@@ -1,5 +1,7 @@
 # LUON front-end guidelines
 
+This guide is made and maintained to improve collaboration and code quality by writing maintainable and structured code.
+
 ## contents
 
 1. [[HTML|HTML]]
