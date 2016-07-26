@@ -36,8 +36,6 @@ Closing tags are optional for some elements, but we use closing tags at all time
 ### Double quotes
 Use double quotes around attributes at all times
 ```html
-⛔ <a href=index.html class=btn
-⛔ <img src="logo.png" />
-✅ <br>
-✅ <link rel="stylesheet" href="css/style.css">
+⛔ <a href="index.html" class=btn>
+✅ <a href="index.html" class="btn">
 ```
