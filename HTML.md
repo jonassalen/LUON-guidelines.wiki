@@ -123,7 +123,7 @@ Use the lang-attribute to define the language the content is in. This can be ove
   <meta property="og:type" content="website">
   <meta property="og:title" content="">
   <meta property="og:description" content="">
-  <meta property="og:image" content="">
+  <meta property="og:image" content=""> <!-- 1200x630 pixels -->
   ```
 
 - Twitter uses cards - [documentation](https://dev.twitter.com/cards/overview) - [card validator](https://cards-dev.twitter.com/validator)
