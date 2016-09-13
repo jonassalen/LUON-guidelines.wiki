@@ -110,6 +110,11 @@ Use the lang-attribute to define the language the content is in. This can be ove
 <meta charset="UTF-8">
 ```
 
+**viewport**: make scaling possible, set initial scale to 100% and initial width to the full width of the device
+```html
+<meta name="viewport" content="width=device-width,initial-scale=1">
+```
+
 **social meta-tags**: you can help facebook, twitter and other social media sites by adding some extra meta-tags to your website
 - Facebook uses the opengraph protocol - [documentation](http://ogp.me/) - [debugger](https://developers.facebook.com/tools/debug/)
 
