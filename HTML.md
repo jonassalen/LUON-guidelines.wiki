@@ -81,6 +81,14 @@ Use the lang-attribute to define the language the content is in. This can be ove
 </html>
 ```
 
+You can use this in your CSS to make language-specific changes:
+
+```css
+[lang="fr"] {
+...
+}
+```
+
 ### title & description
 
 
