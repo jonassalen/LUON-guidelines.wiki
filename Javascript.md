@@ -5,7 +5,7 @@ Jquery is bloated for smaller projects, so for performance please write Vanilla 
 ##JQuery module pattern:
 If you need to write Jquery, please structure your code according the 'module pattern'. This offers privacy for variables and functions while exposing a public API if desired. [Read more about the module pattern](https://learn.jquery.com/code-organization/concepts/#the-module-pattern)
 
-`javascript
+```javascript
 
 var functietitel = (function () {
 
