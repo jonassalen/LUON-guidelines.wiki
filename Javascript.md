@@ -8,24 +8,18 @@ If you need to write Jquery, please structure your code according the 'module pa
 ```javascript
 
 var functietitel = (function () {
-
   var functievariabele = 0;
-    
   var init = function (contentObj) {
     // your code here
   };
   return {
     init: init
   };
-  
 })();
 
 $(document).ready(function() {
-
   // init your code
-
   functietitel.init($('#page'));
-
 });
 
-`
+```
