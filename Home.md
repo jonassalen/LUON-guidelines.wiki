@@ -5,7 +5,6 @@ This guide is made and maintained to improve collaboration and code quality by w
 ## contents
 1. [[Tools & settings|Tools-&-settings]]
 2. [[HTML|HTML]]
-  - Test
 3. [[CSS|CSS]]
 4. [[Javascript|Javascript]]
 5. [[Images|Images]]
