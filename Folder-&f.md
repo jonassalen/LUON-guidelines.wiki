@@ -1,23 +1,30 @@
 ```.
+├── _prototype
+│   ├── index.html
+│   ├── js
+│       └── init.js
+│   └── less
+│       ├── bootstrap.less
+│       ├── fonts.less
+│       ├── mixins.less
+│       ├── print.less
+│       ├── style.less
+│       └── variables.less
 ├── css
-│   ├── main.css
-│   └── normalize.css
-├── doc
-├── img
-├── js
-│   ├── main.js
-│   ├── plugins.js
-│   └── vendor
-│       ├── jquery.min.js
-│       └── modernizr.min.js
-├── .editorconfig
-├── .htaccess
-├── 404.html
+│   ├── style.css
+│   └── style.css.map
+├── fonts
+├── images
+│   ├── layout
+│   ├── pages
+│   └── temp
+├── scripts
+│   ├── plugins
+│   └── init.js
 ├── apple-touch-icon.png
-├── browserconfig.xml
-├── index.html
+├── config.codekit
+├── favicon.ico
+├── README.md
 ├── humans.txt
 ├── robots.txt
-├── favicon.ico
-├── tile-wide.png
-└── tile.png```
+├── favicon.ico```
