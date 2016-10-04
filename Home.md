@@ -9,4 +9,4 @@ This guide is made and maintained to improve collaboration and code quality by w
 3. [[CSS|CSS]]
 4. [[Javascript|Javascript]]
 5. [[Images|Images]]
-6. Tools
+6. [Launch checklist](Launch-checklist)
