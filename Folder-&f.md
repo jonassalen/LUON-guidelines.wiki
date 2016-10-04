@@ -1,4 +1,5 @@
-```.
+```
+.
 ├── _prototype
 │   ├── index.html
 │   ├── js
@@ -27,4 +28,5 @@
 ├── README.md
 ├── humans.txt
 ├── robots.txt
-├── favicon.ico```
+└── favicon.ico
+```
