@@ -1,5 +1,6 @@
 1. [Syntax](#syntax)
 2. [Doctype & head](#doctype--head)
+3. [Performance & semantics](#performance--semantics)
 
 # Syntax
 
@@ -153,7 +154,7 @@ You can use this in your CSS to make language-specific changes:
 
 ### CSS en JS files
 
-Include CSS-files in the ```<head>``` and - if possible JS-files at the end of the ```<body>```. Don't use the type-attribute.
+Include CSS-files in the ```<head>``` and - if possible JS-files at the end of the ```<body>```. Don't use the type-attribute (Per HTML5 spec, there is no need to specify a type).
 ```html
 <head>
   <link rel="stylesheet" href="style.css">
@@ -162,4 +163,40 @@ Include CSS-files in the ```<head>``` and - if possible JS-files at the end of t
   ...
   <script src="javascript.js"></script>
 </body>
+```
+### Inline style en scripts
+
+There is no need to use inline styles or scripts, except for third-party tools (addthis, analytics,...).
+
+# Performance & semantics
+
+## Semantics
+
+### Use correct HTML for it's purpose
+Use elements for what they have been created for. For example: use H1, H2, H3,... for headings and structure in your content, use <a> for a link, <button> for an action. a div is not accessible, so don't use it to attach an event in javascript.
+
+⛔ DON'T
+```html
+<div onclick="">Click here</div>
+<a href="#">Submit this form</a>
+```
+✅ DO
+```html
+<a href="#">Click here</a>
+<button type="submit">Submit this form</button>
+```
+
+### Use tables if needed, not for layout
+Tables are used for tabular data. Even when it seems impossible to make responsive. Don't ever use tables for layout (are we still in the nineties?).
+
+### Avoid unnecessary HTML elements
+Sometimes you want to add extra elements, just to use as a design-element. If there is no need for a real element (because it has a functionality or it needs it semantically), please use pseudo-elements. 
+
+⛔ DON'T
+```html
+<h1><span class="arrow-before">Title of the page</span></h1>
+```
+✅ DO
+```html
+<h1>Title of the page</h1>
 ```
