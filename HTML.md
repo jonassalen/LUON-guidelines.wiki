@@ -198,5 +198,5 @@ Sometimes you want to add extra elements, just to use as a design-element. If th
 ```
 ✅ DO
 ```html
-<h1>Title of the page</h1>
+<h1>(::before)Title of the page</h1>
 ```
