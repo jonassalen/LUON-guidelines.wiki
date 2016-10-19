@@ -62,6 +62,11 @@ Indent nested elements, except for inline elements.
 
 Write HTML in lowercase. 
 
+
+
+
+
+
 # Doctype & head
 
 ### Doctype
@@ -168,9 +173,12 @@ Include CSS-files in the ```<head>``` and - if possible JS-files at the end of t
 
 There is no need to use inline styles or scripts, except for third-party tools (addthis, analytics,...).
 
-# Performance & semantics
 
-## Semantics
+
+
+
+
+# Semantics
 
 ### Use correct HTML for it's purpose
 Use elements for what they have been created for. For example: use H1, H2, H3,... for headings and structure in your content, use <a> for a link, <button> for an action. a div is not accessible, so don't use it to attach an event in javascript.
@@ -200,3 +208,11 @@ Sometimes you want to add extra elements, just to use as a design-element. If th
 ```html
 <h1 class="title--arrow">(::before)Title of the page</h1>
 ```
+
+
+
+
+
+
+# Comments
+
