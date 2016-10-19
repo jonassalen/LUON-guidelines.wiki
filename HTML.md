@@ -1,5 +1,5 @@
 1. [Syntax](#syntax)
-2. [Organisation](#organisation)
+2. [Structure](#structure)
 3. [Semantics](#semantics)
 4. [Doctype & head](#doctype--head)
 
