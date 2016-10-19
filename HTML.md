@@ -69,6 +69,21 @@ Write HTML in lowercase.
 
 ### Comments
 
+### Indenting code
+
+For readability, please indent all children of a parent, except if only one is present.
+
+```html
+<ul>
+  <li><a href="#>info</a></li>
+  <li>
+    <ul>
+      <li><a href="#" class="is-active">about us</a></li>
+      <li><a href="#">our mission</a><li>
+    </ul>
+  </li>
+</ul>
+```
 
 
 ### CSS en JS files
