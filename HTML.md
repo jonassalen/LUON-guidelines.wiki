@@ -107,6 +107,7 @@ Use elements for what they have been created for. For example: use ```H1```, ```
 
 The basic SEO-rules for SEO are simple: one ```<h1>``` for the title of the page, and the other headings for defining the main structure of your page. One exception: a onepager/landingpage can have multiple ```<h1>```'s, one for each section.
 Sometimes the design is not conform this structure. That's why we always uses classes on headings for styling. This is also relevant in our philosophy of writing atomic CSS.
+
 ✅ DO
 ```html
 <h1 class="title-1">Pagetitle</h1>
