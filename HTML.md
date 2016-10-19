@@ -63,6 +63,19 @@ Indent nested elements, except for inline elements.
 
 Write HTML in lowercase. 
 
+### Special characters
+
+Only escape &, <, >, ", and ' with named character references
+
+⛔ DON'T
+```html
+<h1>"HTML" & CSS are 'easy'</h1>
+
+```
+✅ DO
+```html
+<h1>&quot;HTML&quot; &amp; CSS are &#39;easy&#39;</h1>
+```
 
 # Structure
 > Your HTML should be straightforward and readable by everyone. If needed, you can add comments to document your code, but this is optional and only necessary if something in your code needs more extra information.
@@ -73,7 +86,9 @@ Write HTML in lowercase.
 
 For readability, please indent all children of a parent, except if only one is present.
 
-```html
+Escape ```&```, ```<```, ```>```, ```"```, and ```'``` with named character references
+
+html
 <ul>
   <li><a href="#">info</a></li>
   <li>
