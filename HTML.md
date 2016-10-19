@@ -1,6 +1,6 @@
 1. [Syntax](#syntax)
 2. [Structure](#structure)
-3. [Semantics](#semantics)
+3. [Semantics & accessibility](#semantics--accessibility)
 4. [Doctype & head](#doctype--head)
 
 # Syntax
@@ -193,6 +193,7 @@ Don't use ```<b>```, ```<u>```, ```<i>``` or ```<s>```, which are style-tags. Us
 ### Use HTML5 semantic elements for grouping
 
 A small recap of the semantic elements:
+**```<header>``` and ```<footer>```:** represents a group of introductory or footer aids for the nearest semantic container. This can be the ```<body>```, an ```<article>```, ```<section>```, ```<aside>``` or even ```<nav>```.
 
 
 ### Avoid unnecessary HTML elements
