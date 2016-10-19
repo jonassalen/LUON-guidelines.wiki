@@ -141,7 +141,7 @@ Include CSS-files in the ```<head>``` and - if possible JS-files at the end of t
 
 There is no need to use inline styles or scripts, except for third-party tools (addthis, analytics,...).
 
-# Semantics
+# Semantics & accessibility
 
 ### Use correct HTML for it's purpose
 Use elements for what they have been created for. For example: use ```H1```, ```H2```, ```H3```,... for headings and structure in your content, use ```<a>``` for a link, ```<button>``` for an action. a ```<div>``` is not accessible, so don't use it to attach an event in javascript.
@@ -170,7 +170,22 @@ Sometimes the design is not conform this structure. That's why we always uses cl
 ```
 
 ### Use tables if needed, not for layout
+
 Tables are used for tabular data. Even when it seems impossible to make responsive. Don't ever use tables for layout (are we still in the nineties?).
+
+### alt on images
+
+Always use ant alt-attribute on images. Use a descriptive text. If the image is purely decorative, leave the alt-attribute empty. The title-tag is optional, and only needed 
+
+⛔ DON'T
+```html
+<img src="../images/bike.jpg" alt="Photo">
+```
+✅ DO
+```html
+<img src="../images/bike.jpg" alt="A red bike parked against the wall">
+```
+
 
 ### Use semantic elements
 Don't use ```<b>```, ```<u>```, ```<i>``` or ```<s>```, which are style-tags. Use their semantic equivalents instead: ```<strong>```, ```<em>```, ```<del>```
@@ -283,3 +298,6 @@ You can use this in your CSS to make language-specific changes:
 <link rel="apple-touch-icon" href="apple-touch-icon.png"> <!-- 180x180 pixels -->
 <meta name="theme-color" content="#db5945"> <!-- ANDROID chrome color -->
 ```
+
+### other
+- never use a ```<base href="">``` element
