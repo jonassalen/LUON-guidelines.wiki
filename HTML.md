@@ -67,7 +67,7 @@ Write HTML in lowercase.
 
 Only escape &, <, >, ", and ' with named character references
 
-```
+```html
 & becomes &amp;
 < becomes &lt;
 > becomes &gt;
