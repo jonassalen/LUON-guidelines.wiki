@@ -193,8 +193,30 @@ Don't use ```<b>```, ```<u>```, ```<i>``` or ```<s>```, which are style-tags. Us
 ### Use HTML5 semantic elements for grouping
 
 A small recap of the semantic elements:
+
 **```<header>``` and ```<footer>```:** represents a group of introductory or footer aids for the nearest semantic container. This can be the ```<body>```, an ```<article>```, ```<section>```, ```<aside>``` or even ```<nav>```.
 
+**```<nav>```:** a section of a page that links to other pages or to parts within the page: a section with navigation links. Best only used for the primary set of navigational links
+
+**```<main>```:** represents the main content of the page. Be aware: the content within ```<main>``` should be unique within the site.
+
+**```<section>```:** use this to define a general section in the page. This element should group a piece of content and has it's own heading-hierarchy (```<h1>``` to ```<h6>```). These can be nested.
+
+**```<article>```:** this contains a piece of content that can be on it's own; a blog post, a news item, a recipe, a widget,... This content is self-contained. As with a ```<section>```; the do need a heading and can be nested.
+
+**```<aside>```:** for complementary content such as sidebars.
+
+**```<figure>``` and ```<figcaption>```:** as with an ```<article>```; this should be a self-contained element. Not every image is a ```<figure>```. This can also be a quote, a piece of code or a diagram. A ```<figcaption>``` describes the <figure>
+
+If possible, you should use one of these semantic elements for your page structure (instead of a <div>). [More in depth information about these elements](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_HTML_sections_and_outlines).
+
+Use [this flowchart](https://github.com/jonassalen/LUON-guidelines/blob/master/images/sectioning-flowchart.png)to decide which element you should use. (hint: a ```<div>``` is a valid option)
+
+General practices:
+- don't use a <section> as a wrapper, only use it if semantically correct.
+- only use a <header> in an article if it is needed to group elements. Don't use it just around a <h2>
+- use <nav> only for the primary list of navigation links. Preferably not in the <footer> or <aside>
+- not every image is a ```<figure>```
 
 ### Avoid unnecessary HTML elements
 Sometimes you want to add extra elements, just to use as a design-element. If there is no need for a real element (because it has a functionality or it needs it semantically), please use pseudo-elements. 
