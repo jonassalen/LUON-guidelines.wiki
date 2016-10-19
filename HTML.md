@@ -67,11 +67,13 @@ Write HTML in lowercase.
 
 Only escape &, <, >, ", and ' with named character references
 
+```
 & becomes &amp;
 < becomes &lt;
 > becomes &gt;
 " becomes &quot;
 ' becomes &#39;
+```
 
 # Structure
 > Your HTML should be straightforward and readable by everyone. If needed, you can add comments to document your code, but this is optional and only necessary if something in your code needs more extra information.
