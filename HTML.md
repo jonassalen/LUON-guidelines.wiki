@@ -1,6 +1,7 @@
 1. [Syntax](#syntax)
-2. [Doctype & head](#doctype--head)
-3. [Performance & semantics](#performance--semantics)
+2. [Organisation](#organisation)
+3. [Semantics](#semantics)
+4. [Doctype & head](#doctype--head)
 
 # Syntax
 
@@ -63,7 +64,74 @@ Indent nested elements, except for inline elements.
 Write HTML in lowercase. 
 
 
+# Structure
+> Your HTML should be straightforward and readable by everyone. If needed, you can add comments to document your code, but this is optional and only necessary if something in your code needs more extra information.
 
+### Comments
+
+
+
+### CSS en JS files
+
+Include CSS-files in the ```<head>``` and - if possible JS-files at the end of the ```<body>```. Don't use the type-attribute (Per HTML5 spec, there is no need to specify a type).
+```html
+<head>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  ...
+  <script src="javascript.js"></script>
+</body>
+```
+### Inline style en scripts
+
+There is no need to use inline styles or scripts, except for third-party tools (addthis, analytics,...).
+
+# Semantics
+
+### Use correct HTML for it's purpose
+Use elements for what they have been created for. For example: use H1, H2, H3,... for headings and structure in your content, use <a> for a link, <button> for an action. a div is not accessible, so don't use it to attach an event in javascript.
+
+⛔ DON'T
+```html
+<div onclick="">Click here</div>
+<a href="#">Submit this form</a>
+```
+✅ DO
+```html
+<a href="#">Click here</a>
+<button type="submit">Submit this form</button>
+```
+
+### Use headings for SEO, not for styling
+The basic SEO-rules for SEO are simple: one h1 for the title of the page, and the other headings for defining the main structure of your page. One exception: a onepager/landingpage can have multiple <h1>'s, one for each section.
+Sometimes the design is not conform this structure. That's why we always uses classes on headings for styling. This is also relevant in our philosophy of writing atomic CSS.
+✅ DO
+```html
+<h1 class="title-1">Pagetitle</h1>
+<h2 class="title-4">Subsection</h2>
+<h3 class="title-2">Subtitle</h3>
+```
+
+### Use tables if needed, not for layout
+Tables are used for tabular data. Even when it seems impossible to make responsive. Don't ever use tables for layout (are we still in the nineties?).
+
+### Use HTML5 semantic elements
+
+A small recap of the semantic elements:
+
+
+### Avoid unnecessary HTML elements
+Sometimes you want to add extra elements, just to use as a design-element. If there is no need for a real element (because it has a functionality or it needs it semantically), please use pseudo-elements. 
+
+⛔ DON'T
+```html
+<h1><span class="arrow-before">Title of the page</span></h1>
+```
+✅ DO
+```html
+<h1 class="title--arrow">(::before)Title of the page</h1>
+```
 
 
 
@@ -156,63 +224,3 @@ You can use this in your CSS to make language-specific changes:
 <link rel="apple-touch-icon" href="apple-touch-icon.png"> <!-- 180x180 pixels -->
 <meta name="theme-color" content="#db5945"> <!-- ANDROID chrome color -->
 ```
-
-### CSS en JS files
-
-Include CSS-files in the ```<head>``` and - if possible JS-files at the end of the ```<body>```. Don't use the type-attribute (Per HTML5 spec, there is no need to specify a type).
-```html
-<head>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  ...
-  <script src="javascript.js"></script>
-</body>
-```
-### Inline style en scripts
-
-There is no need to use inline styles or scripts, except for third-party tools (addthis, analytics,...).
-
-
-
-
-
-
-# Semantics
-
-### Use correct HTML for it's purpose
-Use elements for what they have been created for. For example: use H1, H2, H3,... for headings and structure in your content, use <a> for a link, <button> for an action. a div is not accessible, so don't use it to attach an event in javascript.
-
-⛔ DON'T
-```html
-<div onclick="">Click here</div>
-<a href="#">Submit this form</a>
-```
-✅ DO
-```html
-<a href="#">Click here</a>
-<button type="submit">Submit this form</button>
-```
-
-### Use tables if needed, not for layout
-Tables are used for tabular data. Even when it seems impossible to make responsive. Don't ever use tables for layout (are we still in the nineties?).
-
-### Avoid unnecessary HTML elements
-Sometimes you want to add extra elements, just to use as a design-element. If there is no need for a real element (because it has a functionality or it needs it semantically), please use pseudo-elements. 
-
-⛔ DON'T
-```html
-<h1><span class="arrow-before">Title of the page</span></h1>
-```
-✅ DO
-```html
-<h1 class="title--arrow">(::before)Title of the page</h1>
-```
-
-
-
-
-
-
-# Comments
-
