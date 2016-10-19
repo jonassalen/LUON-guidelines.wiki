@@ -188,7 +188,7 @@ Always use ant alt-attribute on images. Use a descriptive text. If the image is 
 
 
 ### Use semantic elements
-Don't use ```<b>```, ```<u>```, ```<i>``` or ```<s>```, which are style-tags. Use their semantic equivalents instead: ```<strong>```, ```<em>```, ```<del>```
+Don't use ```<b>```, ```<u>```, ```<i>``` or ```<s>```, which are style-tags. Use their semantic equivalents instead: ```<strong>```, ```<em>```, ```<del>``` or ```<ins>```
 
 ### Use HTML5 semantic elements for grouping
 
