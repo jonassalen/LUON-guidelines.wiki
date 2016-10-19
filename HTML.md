@@ -173,7 +173,7 @@ Sometimes the design is not conform this structure. That's why we always uses cl
 Tables are used for tabular data. Even when it seems impossible to make responsive. Don't ever use tables for layout (are we still in the nineties?).
 
 ### Use semantic elements
-Don't use <b>, <u>, <i> or <s>, which are style-tags. Use their semantic equivalents instead: <strong>, <em>, <del>
+Don't use ```<b>```, ```<u>```, ```<i>``` or ```<s>```, which are style-tags. Use their semantic equivalents instead: ```<strong>```, ```<em>```, ```<del>```
 
 ### Use HTML5 semantic elements for grouping
 
