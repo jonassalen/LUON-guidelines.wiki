@@ -208,14 +208,14 @@ A small recap of the semantic elements:
 
 **```<figure>``` and ```<figcaption>```:** as with an ```<article>```; this should be a self-contained element. Not every image is a ```<figure>```. This can also be a quote, a piece of code or a diagram. A ```<figcaption>``` describes the <figure>
 
-If possible, you should use one of these semantic elements for your page structure (instead of a <div>). [More in depth information about these elements](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_HTML_sections_and_outlines).
+If possible, you should use one of these semantic elements for your page structure (instead of a ```<div>```). [More in depth information about these elements](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_HTML_sections_and_outlines).
 
 Use [this flowchart](https://github.com/jonassalen/LUON-guidelines/blob/master/images/sectioning-flowchart.png)to decide which element you should use. (hint: a ```<div>``` is a valid option)
 
 General practices:
-- don't use a <section> as a wrapper, only use it if semantically correct.
-- only use a <header> in an article if it is needed to group elements. Don't use it just around a <h2>
-- use <nav> only for the primary list of navigation links. Preferably not in the <footer> or <aside>
+- don't use a ```<section>``` as a wrapper, only use it if semantically correct.
+- only use a ```<header>``` in an article if it is needed to group elements. Don't use it just around a ```<h2>```
+- use ```<nav>``` only for the primary list of navigation links. Preferably not in the ```<footer>``` or ```<aside>```
 - not every image is a ```<figure>```
 
 ### Avoid unnecessary HTML elements
