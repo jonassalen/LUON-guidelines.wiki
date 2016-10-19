@@ -90,7 +90,7 @@ There is no need to use inline styles or scripts, except for third-party tools (
 # Semantics
 
 ### Use correct HTML for it's purpose
-Use elements for what they have been created for. For example: use H1, H2, H3,... for headings and structure in your content, use `<a>` for a link, <button> for an action. a div is not accessible, so don't use it to attach an event in javascript.
+Use elements for what they have been created for. For example: use ```H1```, ```H2```, ```H3```,... for headings and structure in your content, use ```<a>``` for a link, ```<button>``` for an action. a ```<div>``` is not accessible, so don't use it to attach an event in javascript.
 
 ⛔ DON'T
 ```html
@@ -105,7 +105,7 @@ Use elements for what they have been created for. For example: use H1, H2, H3,..
 
 ### Use headings for SEO, not for styling
 
-The basic SEO-rules for SEO are simple: one h1 for the title of the page, and the other headings for defining the main structure of your page. One exception: a onepager/landingpage can have multiple <h1>'s, one for each section.
+The basic SEO-rules for SEO are simple: one ```<h1>``` for the title of the page, and the other headings for defining the main structure of your page. One exception: a onepager/landingpage can have multiple ```<h1>```'s, one for each section.
 Sometimes the design is not conform this structure. That's why we always uses classes on headings for styling. This is also relevant in our philosophy of writing atomic CSS.
 ✅ DO
 ```html
