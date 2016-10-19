@@ -75,10 +75,36 @@ Only escape &, <, >, ", and ' with named character references
 ' becomes &#39;
 ```
 
+### Non-breakable spaces & soft hyphen
+
+Use ```&nbsp;``` if something cannot stand at itself on a new line: for example in french some punctuation has a space before it.
+For very long words, you can use ```&shy;``` to place a hyphen, only if needed.
+
+```html
+<p>Cet animal est vraiment gigantesque&nbsp;!</p>
+<h1>Supercalifragilistic&shy;expialidocious</h1>
+```
+
 # Structure
 > Your HTML should be straightforward and readable by everyone. If needed, you can add comments to document your code, but this is optional and only necessary if something in your code needs more extra information.
 
 ### Comments
+
+Only use comments if needed; if something would cause confusion for other developers, to hide elements from the markup (document with your name and why you commented it out) or for inline blocks of javascript.
+
+```html
+<!-- HIDDEN by Jonas on 20/10/2016 - only used in future versions
+  <section class="promoted">
+    ...
+  </section>
+-->
+
+<!-- ADDTHIS CODE -->
+  <script>
+    ...
+  </script>
+<!-- END ADDTHIS CODE -->
+```
 
 ### Indenting code
 
@@ -86,7 +112,7 @@ For readability, please indent all children of a parent, except if only one is p
 
 Escape ```&```, ```<```, ```>```, ```"```, and ```'``` with named character references
 
-html
+```html
 <ul>
   <li><a href="#">info</a></li>
   <li>
