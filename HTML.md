@@ -4,6 +4,9 @@
 4. [Forms](#forms)
 5. [Doctype & head](#doctype--head)
 
+
+<hr>
+
 # Syntax
 
 ### indentation
