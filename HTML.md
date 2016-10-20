@@ -1,7 +1,8 @@
 1. [Syntax](#syntax)
 2. [Structure](#structure)
 3. [Semantics & accessibility](#semantics--accessibility)
-4. [Doctype & head](#doctype--head)
+4. [Forms](#forms)
+5. [Doctype & head](#doctype--head)
 
 # Syntax
 
@@ -11,7 +12,7 @@ We use soft tabs with 2 spaces. See [[tools|Tools-&-settings]]
 ### Trailing slash
 
 We don't write a trailing slash in self-closing elements
- 
+
 ```html
 ⛔ <br />
 ⛔ <img src="logo.png" />
@@ -38,8 +39,8 @@ Closing tags are optional for some elements, but we use closing tags at all time
 </ul>
 ```
 
-### Double quotes
-Use double quotes around attributes at all times
+### Attributes
+Use double quotes for attributes, rather than single quotes (or even worse; no quotes).
 ```html
 ⛔ <div class=wrapper>
 ✅ <div class="wrapper">
@@ -61,7 +62,7 @@ Indent nested elements, except for inline elements.
 
 ### Capitalization
 
-Write HTML in lowercase. 
+Write HTML in lowercase.
 
 ### Special characters
 
@@ -175,7 +176,7 @@ Tables are used for tabular data. Even when it seems impossible to make responsi
 
 ### alt on images
 
-Always use ant alt-attribute on images. Use a descriptive text. If the image is purely decorative, leave the alt-attribute empty. The title-tag is optional, and only needed 
+Always use ant alt-attribute on images. Use a descriptive text. If the image is purely decorative, leave the alt-attribute empty. The title-tag is optional, and only needed
 
 ⛔ DON'T
 ```html
@@ -219,7 +220,7 @@ General practices:
 - not every image is a ```<figure>```
 
 ### Avoid unnecessary HTML elements
-Sometimes you want to add extra elements, just to use as a design-element. If there is no need for a real element (because it has a functionality or it needs it semantically), please use pseudo-elements. 
+Sometimes you want to add extra elements, just to use as a design-element. If there is no need for a real element (because it has a functionality or it needs it semantically), please use pseudo-elements.
 
 ⛔ DON'T
 ```html
@@ -230,7 +231,45 @@ Sometimes you want to add extra elements, just to use as a design-element. If th
 <h1 class="title--arrow">(::before)Title of the page</h1>
 ```
 
+# Forms
 
+### Labels
+
+Every input field should have a ```<label>```. No exception. If you want to hide the label you can use the class .sr-only, so it will be still readable by screenreaders.
+
+Preferably you wrap a ```<label>``` around an ```<input type="radio">``` or ```<input type="checkbox">``` and the label text. This will make sure the whole thing is clickable. For an textual input, make sure to relate the label and the input by using the for=""-attribute.
+
+### placeholder
+
+Never use a placeholder-attribute as a surrogate for a ```<label>```. Placeholders are not accessible and have a very bad user experience. The only exception may be forms with only one ```<input>```. Make sure the user has a clue while filling in the form fields, even when they are already filled by autocomplete.
+
+### input types
+
+Make use of the newer input types. These are not totally supported yet (I'm looking at you Microsoft), but can be a great progressive enhancement for newer browsers. The main advantage is validation and the specific keyboards while focussing on these fields on mobile browsers.
+
+```html
+<input type="number">
+<input type="tel">
+<input type="email">
+<input type="url">
+```
+
+Please also use these attributes if applicable:
+
+**required**: usefull for validation
+**pattern**: defines a validation pattern by using a regular expression. [Some examples](http://www.html5pattern.com/)
+**minlength** & **maxlength**: sets the minimum and maximum character length
+**autocomplete**: only handy if you want to disable the browser-specific autocomplete
+**readonly** & disabled: self-explanatory
+**accept**: only for <input type="file">. Used to define the filetypes the 'select file'-dialog can accept. [more info](http://www.wufoo.com/html5/attributes/07-accept.html)
+
+### validation
+
+Please use the browser-supplied for validation. [More information on MDN](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Forms/Data_form_validation)
+Use the :valid, :invalid and :required CSS pseudo-classes if possible, or add functionality with javascript. 
+Since IE9 doesn't support this kind of validation, make sure to also include [jquery validation](https://jqueryvalidation.org/documentation/)
+
+For complete and safe validation, back-end development should also include server-side-validation.
 
 # Doctype & head
 
@@ -247,7 +286,7 @@ Add the right doctype to make sure the browser uses standards mode.
 Use the lang-attribute to define the language the content is in. This can be overridden per element ```<p lang="fr">Acceuil</p>```. [W3 documentation](https://www.w3.org/International/questions/qa-choosing-language-tags)
 
 ```html
-<html lang="nl>
+<html lang="nl">
 ...
 </html>
 ```
