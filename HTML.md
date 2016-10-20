@@ -4,7 +4,6 @@
 4. [Forms](#forms)
 5. [Doctype & head](#doctype--head)
 
-
 <hr>
 
 # Syntax
@@ -89,6 +88,8 @@ For very long words, you can use ```&shy;``` to place a hyphen, only if needed.
 <h1>Supercalifragilistic&shy;expialidocious</h1>
 ```
 
+<hr>
+
 # Structure
 > Your HTML should be straightforward and readable by everyone. If needed, you can add comments to document your code, but this is optional and only necessary if something in your code needs more extra information.
 
@@ -144,6 +145,8 @@ Include CSS-files in the ```<head>``` and - if possible JS-files at the end of t
 ### Inline style en scripts
 
 There is no need to use inline styles or scripts, except for third-party tools (addthis, analytics,...).
+
+<hr>
 
 # Semantics & accessibility
 
@@ -228,6 +231,8 @@ Sometimes you want to add extra elements, just to use as a design-element. If th
 <h1 class="title--arrow">(::before)Title of the page</h1>
 ```
 
+<hr>
+
 # Forms
 
 ### Labels
@@ -267,6 +272,8 @@ Use the :valid, :invalid and :required CSS pseudo-classes if possible, or add fu
 Since IE9 doesn't support this kind of validation, make sure to also include [jquery validation](https://jqueryvalidation.org/documentation/)
 
 For complete and safe validation, back-end development should also include server-side-validation.
+
+<hr>
 
 # Doctype & head
 
