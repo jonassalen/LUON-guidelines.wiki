@@ -182,7 +182,7 @@ Tables are used for tabular data. Even when it seems impossible to make responsi
 
 ### alt on images
 
-Always use ant alt-attribute on images. Use a descriptive text. If the image is purely decorative, leave the alt-attribute empty. The title-tag is optional, and only needed
+Always use ant alt-attribute on images. Use a descriptive text. If the image is purely decorative, leave the alt-attribute empty. The title-tag is optional.
 
 ⛔ DON'T
 ```html
