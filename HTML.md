@@ -256,17 +256,17 @@ Make use of the newer input types. These are not totally supported yet (I'm look
 
 Please also use these attributes if applicable:
 
-**required**: usefull for validation
-**pattern**: defines a validation pattern by using a regular expression. [Some examples](http://www.html5pattern.com/)
-**minlength** & **maxlength**: sets the minimum and maximum character length
-**autocomplete**: only handy if you want to disable the browser-specific autocomplete
-**readonly** & disabled: self-explanatory
-**accept**: only for <input type="file">. Used to define the filetypes the 'select file'-dialog can accept. [more info](http://www.wufoo.com/html5/attributes/07-accept.html)
+- **required**: usefull for validation
+- **pattern**: defines a validation pattern by using a regular expression. [Some examples](http://www.html5pattern.com/)
+- **minlength** & **maxlength**: sets the minimum and maximum character length
+- **autocomplete**: only handy if you want to disable the browser-specific autocomplete
+- **readonly** & disabled: self-explanatory
+- **accept**: only for <input type="file">. Used to define the filetypes the 'select file'-dialog can accept. [more info](http://www.wufoo.com/html5/attributes/07-accept.html)
 
 ### validation
 
 Please use the browser-supplied for validation. [More information on MDN](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Forms/Data_form_validation)
-Use the :valid, :invalid and :required CSS pseudo-classes if possible, or add functionality with javascript. 
+Use the :valid, :invalid and :required CSS pseudo-classes if possible, or add functionality with javascript.
 Since IE9 doesn't support this kind of validation, make sure to also include [jquery validation](https://jqueryvalidation.org/documentation/)
 
 For complete and safe validation, back-end development should also include server-side-validation.
