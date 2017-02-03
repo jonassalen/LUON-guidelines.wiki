@@ -42,9 +42,9 @@ Closing tags are optional for some elements, but we use closing tags at all time
 ```
 
 ### Attributes
-Use double quotes for attributes, rather than single quotes (or even worse; no quotes).
+Use double quotes for attributes, rather than single quotes (or even worse; no quotes). Use lowercase attributes at all times.
 ```html
-⛔ <div class=wrapper>
+⛔ <div class=Wrapper>
 ✅ <div class="wrapper">
 ```
 
@@ -114,8 +114,6 @@ Only use comments if needed; if something would cause confusion for other develo
 ### Indenting code
 
 For readability, please indent all children of a parent, except if only one is present.
-
-Escape ```&```, ```<```, ```>```, ```"```, and ```'``` with named character references
 
 ```html
 <ul>
