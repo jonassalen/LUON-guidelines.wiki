@@ -32,7 +32,7 @@ This defines a good ruleset:
 - opening brace on the same line as the last selector (and a space before)
 - properties and values on the same line, with a space after the delimiter
 - every declaration is ended with a semi-colon (;)
-- each declaration gets a new line and are aligned left.
+- each declaration gets a new line and is aligned left.
 - closing brace on a new line
 - in SCSS a selector can be nested. Use this to encapsulate child selectors.
 
@@ -54,6 +54,13 @@ Selectors, properties and values shall never be capitalised, except for followin
 ### Prefixes
 Don't declare any vendor-specific prefixes. Codekit will add them if needed.
 Make sure **Run Autoprefixer on the CSS file** is enabled for your SCSS files.
+
+### shorthand, order of properties,...
+We strive to use shorthand values for properties as margin, padding or background of needed. Don't be too strict on this rule.
+
+### !important
+There is only one use-case for using !important: when overruling inline-CSS from a third-party developer (for plugins as addthis,...).
+If you need !important to overrule your own CSS, you did something wrong. [Read about specificity](https://www.smashingmagazine.com/2007/07/css-specificity-things-you-should-know/) for solutions to fix this mess.
 
 <hr>
 
@@ -110,7 +117,7 @@ Don't forget you can still use comments to explain or temporarily disable certai
 body {
   height: 100%; /* need for full background photo */
 }
-/*
+/* not true anymore
 .michaeljackson {
   color: @brown;
 }
@@ -118,3 +125,22 @@ body {
 ```
 
 ### Media queries
+We define media-queries where needed. This means that you can have the same mediaquery a few times in one file. 
+If a **module** or global style needs a mediaquery, just put it in like this. Use one specific query for one module. SCSS will handle this just right:
+```css
+.news-item {
+  .news-item__title {
+    ...
+  }
+  @media screen and (min-width: 600px) {
+    .news-item {
+      .news-item__title {
+        ...
+      }
+    }
+  }
+}
+```
+__Exception: print mediaqueries are stored in its dedicated file.__
+
+
