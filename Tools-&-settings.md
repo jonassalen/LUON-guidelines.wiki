@@ -4,6 +4,14 @@
 - Preferred FTP-client: [Filezilla](https://filezilla-project.org/)
 - Compiler: [Codekit](https://incident57.com/codekit/)
 
+## Online Tools
+- [Invision](https://www.invisionapp.com/): for wireframes en design issues
+- [Emailonacid](https://www.emailonacid.com): for email-testing
+- [Litmus](https://www.litmus.com): for email-testing
+- [Sifter](https://luon.sifterapp.com/): for developer-issues
+- [Pagespeed by Google](https://developers.google.com/speed/pagespeed/insights/): for speed testing 
+- [Mobile Friendly by Google](https://search.google.com/search-console/mobile-friendly): for mobile testing
+
 ## Editor settings
 
 > These settings are not optional. Conform indentation and linewrapping make it easy for the whole team to maintain the same code. Screenshots are from Atom.
