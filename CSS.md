@@ -55,8 +55,26 @@ Selectors, properties and values shall never be capitalised, except for followin
 Don't declare any vendor-specific prefixes. Codekit will add them if needed.
 Make sure **Run Autoprefixer on the CSS file** is enabled for your SCSS files.
 
-### shorthand, order of properties,...
+### shorthand
 We strive to use shorthand values for properties as margin, padding or background of needed. Don't be too strict on this rule.
+
+### whitespace
+Put one line of whitespace before and after each structure-comment and between all declarations without any relation.
+```css
+/*------------------------- MODULE: news item ---------------*/
+
+.news {
+  ...
+}
+.news--breaking {
+  ...
+}
+
+.blog {
+  ...
+}
+```  
+_ although, in previous example I would nest the ```&--breaking``` declaration in the ```.news``` declaration_
 
 ### !important
 There is only one use-case for using !important: when overruling inline-CSS from a third-party developer (for plugins as addthis,...).
@@ -141,6 +159,4 @@ If a **module** or global style needs a mediaquery, just put it in like this. Us
   }
 }
 ```
-__Exception: print mediaqueries are stored in its dedicated file.__
-
-
+_Exception: print mediaqueries are stored in its dedicated file._
