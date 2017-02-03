@@ -72,7 +72,7 @@ Make sure **Run Autoprefixer on the CSS file** is enabled for your SCSS files.
   ---------------------------------------------------*/
 ```  
 
-### CSS organisation
+### CSS organisation with comments
 Use a consistent hierarchy to structure your CSS file.
 
 We have 2 ways to use comments for hierarchy.
@@ -103,6 +103,18 @@ When you make additions to an old project from a colleague, don't forget to add 
 ```css
 /*------------------------- MODULE: news item ---------------*/
 /* added by Jonas on 3/02/2017 */
+```
+
+Don't forget you can still use comments to explain or temporarily disable certain parts of code
+```css
+body {
+  height: 100%; /* need for full background photo */
+}
+/*
+.michaeljackson {
+  color: @brown;
+}
+*/
 ```
 
 ### Media queries
