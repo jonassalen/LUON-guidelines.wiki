@@ -263,7 +263,7 @@ Please also use these attributes if applicable:
 - **minlength** & **maxlength**: sets the minimum and maximum character length
 - **autocomplete**: only handy if you want to disable the browser-specific autocomplete
 - **readonly** & **disabled**: self-explanatory
-- **accept**: only for <input type="file">. Used to define the filetypes the 'select file'-dialog can accept. [more info](http://www.wufoo.com/html5/attributes/07-accept.html)
+- **accept**: only for ```<input type="file">```. Used to define the filetypes the 'select file'-dialog can accept. [more info](http://www.wufoo.com/html5/attributes/07-accept.html)
 
 ### validation
 
