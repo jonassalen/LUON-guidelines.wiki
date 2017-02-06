@@ -2,9 +2,27 @@
 2. [Structure](#structure)
 3. [Files](#files)
 4. [BEM](#bem)
-5.
+5. [Extra class conventions](#extra-class-conventions)
 
 <hr>
+
+# How to start
+Planning for CSS development isn't that different than any other Web development. A solid foundation starting point is critical.
+
+Before coding, you should always:
+- Review the design.
+- Plan around technical constraints.
+- Check which elements are used and reused on the website
+- Find out which element are variants on other elements
+
+# Box-model
+
+To simplify CSS authoring, we set the box-sizing attribute to border-box for all page elements.
+```css
+* {
+    box-sizing: border-box;
+}
+```
 
 # Syntax
 
@@ -13,6 +31,12 @@ This is probably the most important thing in these guidelines. Use semantically 
 ```html
 ⛔ <div class="float-left">
 ⛔ <div class="blue">
+⛔ <div class="template-4">
+```
+Names should also be readable. The project you are working on can and will be changed by one of your fellow colleague developers. Make it as easy as possible to read your code.
+```html
+⛔ <div class="btn"> /* I know, bootstrap uses this */
+⛔ <div class="thingie">
 ⛔ <div class="t-12-right">
 ```
 
@@ -59,13 +83,18 @@ This defines a good ruleset:
 
 Here we put the declaration on the same line as the selector, and align all properties and values for better readability.
 
-### Capitalization
-Selectors, properties and values shall never be capitalised, except for following exceptions:
-- Hex-values must be capitalised: #FFFFFF instead of #fff
+### Naming
+- Selectors, properties and values shall never be capitalised, except for following exception: Hex-values must be capitalised: #FFFFFF instead of #fff
+- Do not use camelCasing
+- when a class has multiple words, divide them with a dash (not an underscore)
 
 ### Prefixes
 Don't declare any vendor-specific prefixes. Codekit will add them if needed.
 Make sure **Run Autoprefixer on the CSS file** is enabled for your SCSS files.
+
+### Units
+- use shorthand ```padding: 0 15px``` instead of ```padding: 0 15px 0 15px```
+- use 0 without units if possible
 
 ### shorthand
 We strive to use shorthand values for properties as margin, padding or background of needed. Don't be too strict on this rule.
@@ -115,8 +144,9 @@ Use a consistent hierarchy to structure your CSS file.
 We have 2 ways to use comments for hierarchy.
 
 First, use these **sections** in order specificity:
-- imports of other files
-- Global styles (star-selector, body, html,... )
+- CSS reset if needed
+- imports of other files (frameworks, variables, mixins)
+- Global styles (body, html, containers )
 - Global styles for elements (headers, basic elements,... )
 - CSS for the frame: header & footer
 - Components
@@ -225,6 +255,7 @@ A block can have multiple **Elements** (even duplicates) and can be nested. They
 ```
 
 A **modifier** can not be nested, and the modifier-class can not be used in child elements. You can style all elements with the modifier class on the parent, or use another modifier on the child.
+
 ⛔ DON'T
 ```html
   <div class="news-item news-item--highlight">
@@ -319,6 +350,10 @@ The BEM methodology is perfect to be combined with preprocessors. You can includ
 }
 ```
 
+### Read more about BEM
+- very comprehensive explanation of BEM: [www.bem.info](https://en.bem.info/methodology/quick-start/)
+- Battling BEM: 10 Common Problems And How To Avoid Them: [on smashing magazine](https://www.smashingmagazine.com/2016/06/battling-bem-extended-edition-common-problems-and-how-to-avoid-them/)
+
 # Extra class conventions
 
 ### State
@@ -333,5 +368,20 @@ We define a state with the ```.is-```-class. This will mostly be used if trigger
     </div>
   </div>
 ```
-More possibilities for state-classes: ```is-active``` ```is-open``` ```is-hidden``` ```is-focus```
+More possibilities for state-classes: ```is-active``` ```is-open``` ```is-hidden``` ```is-focus``` ```is-scrollable```
 As seen above, ```is-focus``` is grammatically incorrect, but keeps it standardized.
+
+### javascript
+You can use dedicated javascript-classes to define which element needs interactivity. This can be used in addition to other classes. They use this naming convention: ```.js-```. Using this convention we can separate interactivity and styling. Be sure to never use this class in your CSS, but only in your javascript.
+```html
+  <div class="accordeon js-accordeon">
+    <div class="accordeon__item">
+      <h3 class="accordeon__title">Title</h3>
+      <div class="accordeon__content">content</div>
+    </div>
+  </div>
+```
+
+# Best practices
+
+Margin between elements, always use margin below (cfr. modular)
