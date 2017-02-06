@@ -8,6 +8,18 @@
 
 # Syntax
 
+### naming
+This is probably the most important thing in these guidelines. Use semantically correct names for your classes. In the lifetime of a project the styling or behavior of elements can change. We also strive to develop reusable modular code, so **think** about the elements and their names
+```html
+⛔ <div class="float-left">
+⛔ <div class="blue">
+⛔ <div class="t-12-right">
+```
+
+## Modular
+We only use classes to define our elements. Since we are building modular components, they can be used multiple times on one page. ID's mess with your specificity, so they should be avoided at all times.
+*Exception*: for our frame (header/footer/main area) it is allowed to use an ID if needed.
+
 ### SCSS
 We use SCSS for writing CSS. We compile to CSS with CodeKit. Use the default starterskit for all projects.
 
@@ -143,7 +155,7 @@ body {
 ```
 
 ### Media queries
-We define media-queries where needed. This means that you can have the same mediaquery a few times in one file. 
+We define media-queries where needed. This means that you can have the same mediaquery a few times in one file.
 If a **module** or global style needs a mediaquery, just put it in like this. Use one specific query for one module. SCSS will handle this just right:
 ```css
 .news-item {
@@ -160,3 +172,166 @@ If a **module** or global style needs a mediaquery, just put it in like this. Us
 }
 ```
 _Exception: print mediaqueries are stored in its dedicated file._
+
+# Body class
+Try to avoid html/body/container-classes. The principle of modular CSS is that you put the class on it's designated module. There's mostly no need for general classes. Exception: for differences in the layout of the whole page (as a sort of theme).
+
+# BEM
+> BEM is a highly useful, powerful, and simple naming convention that makes your front-end code easier to read and understand, easier to work with, easier to scale, more robust and explicit, and a lot more strict.
+
+BEM is a simple naming convention that you can use to write understandable, reusable CSS.
+
+### modular
+BEM stands for Block - Element - Modifier. You define independent blocks, with it's own CSS, so your blocks are modular and reusable. The principle of modular building with modifiers makes it ease to adapt and change your CSS if needed.
+
+**Block**: a Block is a standalone entity, a module, that encapsulates behavior and styling. Give this a meaningful, semantically correct name.
+**Element**: an Element is a child of a block, that is semantically dependent of that Block. We give this the same name as the Block, and append the element, divided by 2 underscores: ```**__**```
+**Modifier**: a Modifier is a variant of the Block, so you can change the appearance or the behavior of that Block. Same naming convention as an Element, but with two dashes: ```**--**```
+
+```html
+<div class="news-item news-item--highlight">
+  <h3 class="news-item__title">Title of the news item</h3>
+  <div class="news-item__content">
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus faucibus, velit ut tristique rutrum, tellus odio elementum augue, a fringilla turpis leo ac lectus.</p>
+  </div>  
+</div>
+<div class="news-item">
+  <h3 class="news-item__title">Title of the news item</h3>
+  <div class="news-item__content">
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus faucibus, velit ut tristique rutrum, tellus odio elementum augue, a fringilla turpis leo ac lectus.</p>
+  </div>  
+</div>
+```
+
+### Properties
+
+**Blocks** can be nested within blocks, but they keep their own properties. If you need extra styling or behaviour, you can add a modifier (only if used elsewhere) or make it _also_ and element of the parent block. In the example below, we used both in the 'read-more'-link:
+```html
+  <div class="news-item">
+    <h3 class="news-item__title">Title of the news item</h3>
+    <a class="news-item__readmore button button--secondary">read more</a>
+  </div>
+```
+
+A block can have multiple **Elements** (even duplicates) and can be nested. They can not exist on it's own, but are optional.
+```html
+  <div class="news-item">
+    <h3 class="news-item__title">Title of the news item</h3>
+    <div class="news-item__content">
+      <img class="news-item__content__photo" src="...">
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus faucibus, velit ut tristique rutrum, tellus odio elementum augue, a fringilla turpis leo ac lectus.</p>
+    </div>  
+  </div>
+```
+
+A **modifier** can not be nested, and the modifier-class can not be used in child elements. You can style all elements with the modifier class on the parent, or use another modifier on the child.
+⛔ DON'T
+```html
+  <div class="news-item news-item--highlight">
+    <h3 class="news-item--highlight__title">Title of the news item</h3>
+    ...
+  </div>
+```
+✅ DO
+```html
+  <div class="news-item news-item--highlight">
+    <h3 class="news-item__title">Title of the news item</h3>
+    ...
+  </div>
+  <!-- OR as an alternative, but not recommended  -->
+  <div class="news-item news-item--highlight">
+    <h3 class="news-item__title news-item__title--highlight">Title of the news item</h3>
+    ...
+  </div>
+```
+Modifiers should only modify the current Block (or element) and it's children elements, but in no case it's children Blocks. For example: the modifier on the ```.news-item``` can never change the styling of the button in it:
+```html
+  <div class="news-item--highlight">
+    <h3 class="news-item__title">Title of the news item</h3>
+    <a class="button">read more</a>    
+  </div>
+```
+
+### combination with SCSS
+The BEM methodology is perfect to be combined with preprocessors. You can include classes in another class and combine classnames with the ampersand-symbol.
+
+```css
+.header {
+  &__link {
+    &, &:hover, &:focus {
+      text-decoration: none;
+    }
+  }
+  &__search {
+    ...
+  }
+}
+// compiled code
+.header__link,
+.header__link:hover,
+.header__link:focus {
+  text-decoration: none;
+}
+.header__search {
+  ...
+}
+```
+
+**best practices**
+- use a block name just once, this not only structures your file, but emphasizes the modular nature of the element
+- elements and modifiers are second level selectors
+- each element can have another child element and/or modifiers
+- never include a different block element with a similar name
+
+⛔ DON'T
+```css
+.block {
+  &__element {
+    ...
+  }
+  &__modifier {
+    ...
+  }
+  &-name {
+    &__element {
+      ...
+    }
+  }
+}
+```
+✅ DO
+```css
+.block {
+  &__element {
+    ...
+    &:hover, &:focus {
+      ...
+    }
+  }
+  &__modifier {
+    ...
+  }
+}
+.block-name {
+  &__element {
+    ...
+  }
+}
+```
+
+# Extra class conventions
+
+### State
+We define a state with the ```.is-```-class. This will mostly be used if triggered by an action (javascript) or to define something is active (in a menu).
+```html
+  <div class="accordeon">
+    <div class="accordeon__item is-open">
+      <h3 class="accordeon__title">Title</h3>
+      <div class="accordeon__content">content</div>
+    </div>
+    <div class="accordeon__item">
+    </div>
+  </div>
+```
+More possibilities for state-classes: ```is-active``` ```is-open``` ```is-hidden``` ```is-focus```
+As seen above, ```is-focus``` is grammatically incorrect, but keeps it standardized.
