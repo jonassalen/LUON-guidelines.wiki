@@ -23,6 +23,8 @@ Before delivering your work for back-end development, please tick of every check
 * Do the images have a relevant name?
 * Did you add the [[alt-attribute|HTML#alt-on-images]] to the images?
 * Have you used HTML5-elements for [[semantics|HTML#use-html5-semantic-elements-for-grouping]] (and did you use them right?)
+* Do all form-inputs have a dedicated `<label>`
+* Is everything accessible with (only) the keyboard or touch-device?
 
 ## Page speed 
 * Do you really need all those JS plugins?
