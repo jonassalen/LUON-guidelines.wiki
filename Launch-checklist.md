@@ -22,7 +22,7 @@ Before delivering your work for back-end development, please tick of every check
 ## Usability & accessability
 * Do the images have a relevant name?
 * Did you add the [[alt-attribute|HTML#alt-on-images]] to the images?
-* Have you used HTML5-elements for [[semantics|HTML#use-html5-semantic-elements-for-grouping] (and did you use them right?)
+* Have you used HTML5-elements for [[semantics|HTML#use-html5-semantic-elements-for-grouping]] (and did you use them right?)
 
 ## Page speed 
 * Do you really need all those JS plugins?
